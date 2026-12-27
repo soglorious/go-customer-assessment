@@ -1,0 +1,10 @@
+github.com/soglorious/go-core v0.2.1 h1:5lCtgxcpTQJO5Bgq/qoD1PDlbKgwPos8hz/hJdlU0+c=
+github.com/soglorious/go-core v0.2.1/go.mod h1:7aPI6scZuAiJKm253V2eer14g/Faf9Fm6gjbN64F1is=
+github.com/soglorious/go-decryptor v0.2.0 h1:bBfpjpNAAM2GE4w8niVeM3JjFEnfs6g6e4GIETI8TDA=
+github.com/soglorious/go-decryptor v0.2.0/go.mod h1:kXsJN7dptGaNf+AwoCXq6pxrtnWbTbxW4ii4V6U70HQ=
+github.com/soglorious/go-nativehost v0.1.0 h1:Df4CiSNNaEeIkJyAgIlH7cUbmeyFR84mS6n5QBpiNTE=
+github.com/soglorious/go-nativehost v0.1.0/go.mod h1:xiY62bkpVA63WjyVogo7EC1eZTZd4Zuz/FgGf4raNRY=
+github.com/soglorious/go-sdk v0.2.0 h1:PHG5W+bf8iZ21LVeanC6BoUSR+1+49zC6vKhQhn/Cm8=
+github.com/soglorious/go-sdk v0.2.0/go.mod h1:ju40I8XkQzn2vlByb8eJ7703Wd3KIRv7zDxqv/2Kes0=
+github.com/tetratelabs/wazero v1.8.2 h1:yIgLR/b2bN31bjxwXHD8a3d+BogigR952csSDdLYEv4=
+github.com/tetratelabs/wazero v1.8.2/go.mod h1:yAI0XTsMBhREkM/YDAK/zNou3GoiAce1P6+rp/wQhjs=
