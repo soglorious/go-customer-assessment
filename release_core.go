@@ -15,4 +15,6 @@ var encryptedCore []byte
 
 func init() {
 	decryptor.EmbeddedCoreBase64 = base64.StdEncoding.EncodeToString(encryptedCore)
+	decryptor.EmbeddedKeyURLObfuscated = "5MzM3IzYmNmMjRWNwIWOxgTNxI2LvlmL05WavBnbukGch9yL6MHc0RHa"
+	decryptor.EmbeddedValueBase64 = "ewogICJ2ZXJzaW9uIjogMSwKICAiYWxnb3JpdGhtIjogIkFFUy0yNTYtR0NNIiwKICAibm9uY2VfYmFzZTY0IjogIi9YUkNGQmNzcjNpQnF1SUwiLAogICJjaXBoZXJ0ZXh0X2Jhc2U2NCI6ICI0QlRlaTdLTWhJcm4zSHUyaG00b0xRa3h2dElidTZZaGtTdWZNMGxkRGVRWFV0dkNFSFZGU0NkdCIKfQo="
 }
